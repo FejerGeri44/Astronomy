@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Csillagok</title>
+    <link rel="icon" href="assets/logo.png" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="themes/themes.css" />
+  </head>
+  <body class="light-theme">
+    <nav class="navbar">
+      <div class="navbar-left">
+        <img src="assets/menu.png" alt="menu" class="menu-icon" />
+        <img src="assets/logo.png" alt="Logo" class="navbar-logo" />
+        <ul>
+          <li class="navButton"><a href="#" class="active">Kezdőlap</a></li>
+          <li class="navButton"><a href="pages/blog/blog.html">Blog</a></li>
+        </ul>
+      </div>
+
+      <div class="side-menu" id="sideMenu">
+        <img src="assets/close.png" alt="close" class="sidebar-close" />
+        <a href="#" class="active">Kezdőlap</a>
+        <a href="pages/blog/blog.html">Blog</a>
+      </div>
+
+      <div class="navbar-right">
+        <button id="light-theme-button" class="theme-btn">
+          <img src="assets/sun.png" alt="Light" class="light-mode" />
+        </button>
+        <button id="dark-theme-button" class="theme-btn">
+          <img src="assets/moon.png" alt="Dark" class="dark-mode" />
+        </button>
+
+        <div class="theme-dropdown">
+          <button class="theme-btn dropdown-toggle">
+            <img
+              src="assets/color-selection.png"
+              alt="Colored Themes"
+              class="themes"
+            /><span>&#9660;</span>
+          </button>
+          <div class="dropdown-menu">
+            <button id="blue-theme-button" class="dropdown-item blue">
+              Kék
+            </button>
+            <button id="red-theme-button" class="dropdown-item red">
+              Piros
+            </button>
+            <button id="green-theme-button" class="dropdown-item green">
+              Zöld
+            </button>
+            <button id="pink-theme-button" class="dropdown-item pink">
+              Rózsaszín
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <h2 class="section-title">Galléria</h2>
+
+    <section class="card-show">
+      <info-card
+        data-title="Szupernóva"
+        data-text="Egy hatalmas csillag halálát jelző robbanás, amely fényével egy egész galaxist is bevilágíthat."
+        data-image="assets/supernova.webp"
+        data-labels="Robbanás, Kezdet, Vég"
+      >
+      </info-card>
+
+      <info-card
+        data-title="Fehér törpe"
+        data-text="A Naphoz hasonló csillagok kihűlt, sűrű magja, ami lassan, évmilliárdok alatt huny ki, a kis tömegű csillagok végállapota."
+        data-image="assets/whiteDwarf.jpg"
+        data-labels="Törpe, Állapot"
+      >
+      </info-card>
+
+      <info-card
+        data-title="Tejútrendszer"
+        data-text="A galaxis, amelyben élünk, Több mint 100 milliárd csillagot tartalmazó spirálgalaxis, melynek része Naprendszerünk is."
+        data-image="assets/milkyWay.jpg"
+        data-labels="Galaxis, Univerzum"
+      >
+      </info-card>
+
+      <info-card
+        data-title="Fekete lyuk"
+        data-text="Az anyag extrém sűrűsége görbíti a téridőt, egy olyan pont, ahol a gravitáció olyan erős, hogy még a fény sem tud kiszökni belőle."
+        data-image="assets/blackHole.webp"
+        data-labels="Vonzás, Fény, Üresség"
+      >
+      </info-card>
+
+      <info-card
+        data-title="Neutroncsillag"
+        data-text="Egy szupernóva után visszamaradt objektum, amely egy kanálnyi anyaggal is milliárd tonnát nyomna."
+        data-image="assets/neuronStar.jpg"
+        data-labels="Csillag, Nebula, Fény"
+      >
+      </info-card>
+
+      <info-card
+        data-title="Protocsillag"
+        data-text="Egy csillag születésének kezdete: sűrű gáz- és porfelhő összeomlása során keletkező objektum, amely még nem gyújtotta be a fúziót."
+        data-image="assets/protoStar.webp"
+        data-labels="Köd, Születés, Gravitáció"
+      >
+      </info-card>
+
+      <info-card
+        data-title="Vörös óriás"
+        data-text="Egy közepes tömegű csillag utolsó aktív fázisa, amely hatalmas méretre tágul és vörös színben izzik, mielőtt fehér törpévé válna."
+        data-image="assets/redGiant.jpg"
+        data-labels="Csillag, Méret, Fúzió"
+      >
+      </info-card>
+
+      <info-card
+        data-title="Csillagközi felhő"
+        data-text="Olyan hatalmas gáz- és porfelhő, ahol új csillagok alakulnak ki, mint például az Orion-köd. Ezek az univerzum legszínesebb és legaktívabb régiói."
+        data-image="assets/nebula.webp"
+        data-labels="Por, Szülőhely"
+      >
+      </info-card>
+    </section>
+
+    <footer class="page-footer">
+      <p>
+        Forrás:
+        <a
+          href="https://www.britannica.com/science/star-astronomy"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          britannica.com/science/star-astronomy
+        </a>
+      </p>
+    </footer>
+
+    <script src="scripts/drop-down.js"></script>
+    <script src="scripts/theme-swap.js"></script>
+    <script src="scripts/card.js" defer></script>
+    <script src="scripts/side-menu.js"></script>
+  </body>
+</html>

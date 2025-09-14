@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "sources": [
+    "footer.scss",
+    "footer.css"
+  ],
+  "names": [],
+  "mappings": "AAAA;EACE,gBAAA;EACA,aAAA;EACA,kBAAA;EACA,iBAAA;EACA,wBAAA;EACA,wCAAA;EACA,+CAAA;ACCF;ADCE;EACE,+BAAA;EACA,qBAAA;ACCJ;ADCI;EACE,0BAAA;ACCN",
+  "file": "footer.css"
+}

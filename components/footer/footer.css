@@ -1,0 +1,16 @@
+.page-footer {
+  margin-top: 3rem;
+  padding: 1rem;
+  text-align: center;
+  font-size: 1.2rem;
+  color: var(--theme-text);
+  background-color: var(--theme-footer-bg);
+  border-top: 1px solid var(--theme-border, #ccc);
+}
+.page-footer a {
+  color: var(--theme-footer-link);
+  text-decoration: none;
+}
+.page-footer a:hover {
+  text-decoration: underline;
+} /*# sourceMappingURL=footer.css.map */

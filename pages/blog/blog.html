@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog</title>
+    <link rel="icon" href="../../assets/logo.png" type="image/x-icon" />
+    <link rel="stylesheet" href="blogStyles.css" />
+    <link rel="stylesheet" href="../../themes/themes.css" />
+  </head>
+  <body class="light-theme">
+    <nav class="navbar">
+      <div class="navbar-left">
+        <img src="../../assets/menu.png" alt="menu" class="menu-icon" />
+        <img src="../../assets/logo.png" alt="Logo" class="navbar-logo" />
+        <ul>
+          <li class="navButton"><a href="../../index.html">Kezdőlap</a></li>
+          <li class="navButton"><a href="#" class="active">Blog</a></li>
+        </ul>
+      </div>
+
+      <div class="side-menu" id="sideMenu">
+        <img src="../../assets/close.png" alt="close" class="sidebar-close" />
+        <a href="#" class="active">Kezdőlap</a>
+        <a href="../../pages/blog/blog.html">Blog</a>
+      </div>
+
+      <div class="navbar-right">
+        <button id="light-theme-button" class="theme-btn">
+          <img src="../../assets/sun.png" alt="Light" class="light-mode" />
+        </button>
+        <button id="dark-theme-button" class="theme-btn">
+          <img src="../../assets/moon.png" alt="Dark" class="dark-mode" />
+        </button>
+
+        <div class="theme-dropdown">
+          <button class="theme-btn dropdown-toggle">
+            <img
+              src="../../assets/color-selection.png"
+              alt="Colored Themes"
+              class="themes"
+            /><span>&#9660;</span>
+          </button>
+          <div class="dropdown-menu">
+            <button id="blue-theme-button" class="dropdown-item blue">
+              Kék
+            </button>
+            <button id="red-theme-button" class="dropdown-item red">
+              Piros
+            </button>
+            <button id="green-theme-button" class="dropdown-item green">
+              Zöld
+            </button>
+            <button id="pink-theme-button" class="dropdown-item pink">
+              Rózsaszín
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="image-container">
+      <img src="../../assets/galaxy.jpg" alt="Galaxis" class="galaxy-img" />
+      <div class="image-caption">
+        <h3>A Tejútrendszer titkai</h3>
+        <p>
+          Az Univerzum egyik legismertebb galaxisa, amelynek középpontjában egy
+          szupermasszív fekete lyuk található.
+        </p>
+      </div>
+    </div>
+
+    <main class="blog-container">
+      <h3>Definíció</h3>
+      <p>
+        A
+        <a
+          href="https://hu.wikipedia.org/wiki/Csillag"
+          target="_blank"
+          rel="noopener noreferrer"
+          >csillag</a
+        >
+        egy hatalmas, önállóan fényt kibocsátó égitest, amely főként gázból áll,
+        és fényt valamint hőt bocsát ki a magjában végbemenő
+        <a
+          href="https://hu.wikipedia.org/wiki/Nukle%C3%A1ris_f%C3%BAzi%C3%B3"
+          target="_blank"
+          rel="noopener noreferrer"
+          >nukleáris fúziós</a
+        >
+        reakciók révén. Ez a folyamat elsősorban a hidrogén héliummá történő
+        egyesülését jelenti, amely során energia szabadul fel, ez okozza a
+        csillagok ragyogását. A csillagok mérete, hőmérséklete és színe
+        rendkívül változatos lehet, és létezhetnek önállóan vagy csoportosan,
+        például kettős rendszerekben, halmazokban vagy csillagtársulásokban. A
+        Nap egy tipikus csillag, de léteznek nála sokkal nagyobbak vagy
+        kisebbek, forróbbak vagy hidegebbek is. A csillagok idővel fejlődnek
+        életciklusuk kezdeti tömegüktől függ, és különböző szakaszokba
+        léphetnek, mint például a
+        <a
+          href="https://hu.wikipedia.org/wiki/V%C3%B6r%C3%B6s_%C3%B3ri%C3%A1s"
+          target="_blank"
+          rel="noopener noreferrer"
+          >vörös óriás</a
+        >,
+        <a
+          href="https://hu.wikipedia.org/wiki/Feh%C3%A9r_t%C3%B6rpe"
+          target="_blank"
+          rel="noopener noreferrer"
+          >fehér törpe</a
+        >, vagy akár
+        <a
+          href="https://hu.wikipedia.org/wiki/Szupern%C3%B3va"
+          target="_blank"
+          rel="noopener noreferrer"
+          >szupernóva</a
+        >.
+      </p>
+
+      <h3>Kialakulás és életút</h3>
+      <p>
+        A csillagok kialakulása és életciklusa a molekulafelhőkben kezdődik,
+        ahol a sűrűbb területek, úgynevezett felhőmagok a gravitáció hatására
+        összeomlanak, és protocsillagokká alakulnak. Ezek a protocsillagok
+        tovább gyűjtenek anyagot környezetükből, egészen addig, amíg a magjukban
+        be nem indul a nukleáris fúzió. Ez az esemény jelzi a csillag belépését
+        a Hertzsprung Russell diagram fő sorozatába. A fő sorozat szakaszban a
+        csillagok hidrogént alakítanak héliummá, ami egy olyan folyamat, amely a
+        csillag tömegétől függően akár több milliárd évig is eltarthat.
+      </p>
+      <img src="../../assets/starLife.webp" alt="Blog kép 1" />
+      <p>
+        Amikor a csillagok kifogynak hidrogén üzemanyagukból, elhagyják a fő
+        sorozat szakaszt. Az alacsony vagy közepes tömegű csillagok, mint
+        például a Nap, vörös óriássá tágulnak, majd külső rétegeiket ledobva
+        planetáris ködöt hoznak létre, miközben a magjuk fehér törpévé válik. A
+        nagy tömegű csillagok ennél összetettebb fúziós folyamatokon mennek
+        keresztül, amelyek során nehezebb elemek keletkeznek, egészen addig,
+        amíg szupernóvaként fel nem robbannak. A robbanás után
+        <a
+          href="https://hu.wikipedia.org/wiki/Neutroncsillag"
+          target="_blank"
+          rel="noopener noreferrer"
+          >neutroncsillag</a
+        >
+        vagy
+        <a
+          href="https://hu.wikipedia.org/wiki/Fekete_lyuk"
+          target="_blank"
+          rel="noopener noreferrer"
+          >fekete lyuk</a
+        >
+        marad vissza. A csillag fejlődési útját a kezdeti tömege és összetétele
+        határozza meg.
+      </p>
+
+      <h3>Csillagosztályozás</h3>
+      <p>
+        A csillagokat spektráltípusok szerint sorolják be: O, B, A, F, G, K és
+        M, csökkenő hőmérsékleti sorrendben. További típusok közé tartoznak az
+        L, T és Y osztályok, amelyek a barna törpéket jelölik, valamint az R, N
+        és S típusok, amelyek a szénben gazdag és más hűvös csillagokat
+        képviselik.
+      </p>
+      <p>
+        A csillagokat tovább osztályozzák fényességük alapján is. Az osztályok:
+        I (szuperóriások), II (fényes óriások), III (normál óriások), IV
+        (alóriások) és V (fő sorozati vagy törpecsillagok). További osztályok
+        közé tartozik a VI (alacsony fényességű csillagok) és a VII (fehér
+        törpék). Ezek a csillagok, beleértve a Napot is, hidrosztatikus
+        egyensúlyban vannak, a magjukban hidrogént alakítanak héliummá. A
+        <a
+          href="https://hu.wikipedia.org/wiki/Hertzsprung%E2%80%93Russell-diagram"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Hertzsprung–Russell diagramon</a
+        >
+        egy átlós sávot foglalnak el. Ezek a csillagok nagy méretűek és
+        fényesek, a magjukban lévő hidrogén elfogyása után kitágultak és
+        lehűltek, és a Hertzsprung–Russell diagram jobb felső részén
+        helyezkednek el.
+      </p>
+      <img src="../../assets/starTypes.jpg" alt="Blog kép 1" />
+      <p>
+        Ezek kis méretű, sűrű maradványai az alacsony vagy közepes tömegű
+        csillagoknak, amelyek ledobták külső rétegeiket. A Hertzsprung–Russell
+        diagram bal alsó részén találhatók. Az olyan csillagszerű égitestek,
+        amelyekben nem indul be a hidrogénfúzió, az L, T és Y
+        <a
+          href="https://hu.wikipedia.org/wiki/Spektr%C3%A1lt%C3%ADpus"
+          target="_blank"
+          rel="noopener noreferrer"
+          >spektráltípusokba</a
+        >
+        sorolhatók hűvös hőmérsékletük alapján.
+      </p>
+
+      <h3>Stelláris struktúra</h3>
+      <p>
+        A csillagok összetett szerkezetűek és felépítésük a fejlődési
+        szakaszuktól és a belső folyamatoktól függően változik. Az alábbiakban a
+        csillagok szerkezetének és összetételének részletes felsorolása
+        olvasható.
+      </p>
+      <p>
+        A mag a csillag központi része, ahol a nukleáris fúzió zajlik, amely
+        során a hidrogén héliummá alakul, és energia szabadul fel. Ez a folyamat
+        fokozatosan megváltoztatja a csillag kémiai összetételét, elsősorban a
+        magban, amit közvetlenül nem lehet megfigyelni. A magot körülvevő
+        sugárzási zónában az energia sugárzás útján jut kifelé. A fotonokat a
+        részecskék elnyelik és újra kibocsátják, így az energia fokozatosan a
+        csillag felszíne felé halad.
+      </p>
+      <p>
+        Ebben a külső rétegben az energia hőáramlás útján jut el a felszínre. A
+        forró gáz felemelkedik, lehűl, majd lesüllyed, és ez a körforgás
+        hatékonyan továbbítja az energiát a felszín felé. A fotoszféra a csillag
+        látható felszíne, ahonnan a fény kisugárzódik. Ez az a réteg, ahonnan a
+        csillag sugárzásának nagy része kijut az űrbe.
+      </p>
+      <p>
+        A csillagok elsősorban hidrogénből és héliumból állnak, míg a nehezebb
+        elemek kisebb mennyiségben vannak jelen. Az összetétel idővel változik a
+        nukleáris fúzió és más folyamatok hatására.
+      </p>
+
+      <h3>Csillagenergia forrása</h3>
+      <p>
+        A nukleáris fúzió kulcsfontosságú szerepet játszik a csillagok
+        működésében, mivel ez biztosítja az energiát, amely fenntartja őket, és
+        előidézi az elemek szintézisét. Az alábbiakban a nukleáris fúzió
+        csillagokban betöltött szerepének részletes felsorolása olvasható. A
+        fúziós reakciók jelentik a csillagok, így a Nap, alapvető
+        energiaforrását, mivel ezek során a hidrogén héliummá alakul, és közben
+        energia szabadul fel.
+      </p>
+      <p>
+        A Naphoz hasonló csillagokban a proton–proton ciklus a legfőbb fúziós
+        folyamat, amelynek során a hidrogénatomok egyesülnek, létrehozva
+        deutériumot, hélium-3-at, majd végül hélium-4-et, miközben minden
+        lépésben energia szabadul fel. A csillagokban végbemenő fúziós reakciók
+        könnyű elemek nukleoszintéziséhez vezetnek. Ilyen folyamatok például a
+        CN-ciklus és a CNO-biciklus, amelyek során szén, nitrogén és oxigén vesz
+        részt, hozzájárulva a hélium és más elemek kialakulásához.
+      </p>
+      <img src="../../assets/starFusion.jpg" alt="Blog kép 2" />
+      <p>
+        A
+        <a
+          href="https://hu.wikipedia.org/wiki/Csillagfejl%C5%91d%C3%A9s"
+          target="_blank"
+          rel="noopener noreferrer"
+          >csillagfejlődés</a
+        >
+        egyes szakaszait a hosszú idő alatt végbemenő fúzió okozta
+        összetételbeli változások irányítják, amelyek hatással vannak a csillag
+        méretére és energiamérlegére.
+      </p>
+      <p>
+        A fúzióból származó energia fenntartja az egyensúlyt a forró plazma
+        nyomása és a csillag tömegének gravitációs ereje között, ezáltal
+        stabilizálja a csillag szerkezetét.
+      </p>
+
+      <h3>Kozmikus jelentőség</h3>
+      <p>
+        A csillagok jelentős szerepet töltenek be az univerzumban, mivel
+        különféle kozmikus jelenségekre és folyamatokra vannak hatással. Az
+        alábbiakban szerepel a csillagok fontosságának részletes felsorolása: A
+        csillagok az univerzum elsődleges fény- és hőforrásai. Magjukban zajló
+        nukleáris fúzió hatalmas mennyiségű energiát szabadít fel, amely
+        megvilágítja a galaxisokat.
+      </p>
+      <img src="../../assets/starImportance.webp" alt="Blog kép 3" />
+      <p>
+        A csillagok a nukleáris fúzió során a hidrogénnél és héliumnál nehezebb
+        elemeket hoznak létre, ezzel hozzájárulva az univerzum kémiai
+        sokféleségéhez. A csillagok a galaxisok alapvető építőelemei, különféle
+        szerkezeteket, például csillaghalmazokat alkotnak, és jelentős szerepük
+        van a galaxisok tömegének és dinamikájának alakításában. A csillagok
+        életciklusa, a kialakulástól a szupernóváig, kulcsszerepet játszik a
+        galaxisok fejlődésében és az elemek univerzumban való eloszlásában.
+      </p>
+      <p>
+        A csillagok olyan természetes laboratóriumként szolgálnak, ahol
+        szélsőséges körülmények között zajló fizikai folyamatokat lehet
+        tanulmányozni, ezáltal hozzájárulnak az alapvető fizikai törvények és a
+        kozmológia jobb megértéséhez.
+      </p>
+
+      <h3>Csillagok élete és vége</h3>
+      <p>
+        A csillagok fejlődése és pusztulása több szakaszból áll, amelyek
+        elsősorban a csillag kezdeti tömegétől függenek. Az alábbiakban ezeknek
+        a folyamatoknak a részletes bemutatása olvasható: A csillagok életük
+        nagy részét a fő sorozati szakaszban töltik, ahol a magjukban hidrogént
+        alakítanak héliummá, miközben olyan mennyiségű energiát termelnek, amely
+        ellensúlyozza a gravitációs összehúzódást.
+      </p>
+      <img src="../../assets/starFormation.jpg" alt="Blog kép 3" />
+      <p>
+        Amikor a magban lévő hidrogén elfogy, a csillag vörös óriássá tágul. A
+        mag összehúzódik és felmelegszik, miközben a külső rétegek kitágulnak és
+        lehűlnek, ami a csillag fényességének növekedéséhez vezet. Azokban a
+        csillagokban, amelyek tömege elég nagy, a mag hőmérséklete eléri azt a
+        szintet, amely szükséges a héliumfúzió beindulásához. Ennek során szén
+        és oxigén keletkezik a hármas-alfa folyamat révén. Ez a szakasz a
+        héliumfelvillanással jellemezhető azoknál a csillagoknál, amelyek tömege
+        körülbelül a Nap tömegének felétől háromszorosáig terjed. Miután a
+        magban a hélium is elfogy, a csillag belép az AGB (aszimptotikus
+        óriáság) fázisba, ahol a hélium- és hidrogénfúzió a magot körülvevő
+        rétegekben zajlik, ami újabb kitágulást eredményez. Az alacsony és
+        közepes tömegű csillagok végül ledobják külső rétegeiket, létrehozva egy
+        planetáris ködöt, miközben a magjukból egy főként szénből és oxigénből
+        álló fehér törpe marad vissza.
+      </p>
+      <p>
+        A nagy tömegű csillagokban a fúzió egészen addig folytatódik, amíg vas
+        nem keletkezik, ami végül egy szupernóva-robbanáshoz vezet. A megmaradó
+        mag neutroncsillaggá válhat, vagy ha elég nagy a tömege, akkor fekete
+        lyukká omlik össze. Ezek a szakaszok jól mutatják, hogy a csillagok
+        fejlődési útjai rendkívül változatosak lehetnek, és végül jelentős
+        mértékben hozzájárulnak a galaxisok kémiai gazdagodásához és dinamikus
+        folyamataihoz.
+      </p>
+
+      <h3>Csillagok hatása</h3>
+      <p>
+        A csillagok különböző mechanizmusokon keresztül jelentős hatást
+        gyakorolnak környezetükre. Az alábbiakban ezeknek a hatásoknak a
+        részletes felsorolása olvasható: A csillagok hatalmas mennyiségű
+        energiát és fényt bocsátanak ki a nukleáris fúzió révén, amely
+        megvilágítja és felmelegíti közvetlen környezetüket, befolyásolva a
+        közeli bolygók éghajlatát és viszonyait. A fúziós folyamatok során
+        nehezebb elemek keletkeznek, amelyeket a csillagok csillagszéllel és
+        szupernóva-robbanások révén juttatnak az intersztelláris térbe, így
+        gazdagítva annak kémiai összetételét.
+      </p>
+      <img src="../../assets/starImpact.jpg" alt="Blog kép 3" />
+      <p>
+        A csillagok, különösen azok, amelyek kiterjedt és táguló légkörrel
+        rendelkeznek, csillagszelet bocsáthatnak ki, amely anyagot szállít el a
+        csillagtól, ezáltal befolyásolva a közeli csillagközi tér dinamikáját és
+        összetételét. A csillagok gravitációs vonzása képes alakítani a közeli
+        égitestek, például bolygók, aszteroidák és más csillagok pályáit,
+        ezáltal hatással van a csillagrendszerek szerkezetére és fejlődésére. A
+        csillagok által kibocsátott sugárzás nyomást gyakorolhat a környező
+        gázra és porra, ami sűrűbb csomók kialakulásához vezethet, és ezzel
+        csillagkeletkezést indíthat el a közeli régiókban.
+      </p>
+    </main>
+
+    <footer class="page-footer">
+      <p>
+        Forrás:
+        <a
+          href="https://www.britannica.com/science/star-astronomy"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          britannica.com/science/star-astronomy
+        </a>
+      </p>
+    </footer>
+
+    <script src="../../scripts/drop-down.js"></script>
+    <script src="../../scripts/theme-swap.js"></script>
+    <script src="../../scripts/side-menu.js"></script>
+  </body>
+</html>
